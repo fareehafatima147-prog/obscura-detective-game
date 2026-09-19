@@ -19,4 +19,4 @@ A C# WinForms detective game where players solve mystery cases across multiple c
 - Build & run
 
 ## Author
-- Fareeha Fatima (2025-APC-83)
+- Fareeha Fatima
